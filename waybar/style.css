@@ -1,0 +1,84 @@
+* {
+    border: none;
+    border-radius: 10px;
+    font-family: "FontAwesome", "JetBrainsMono NF", "Roboto Mono", sans-serif;
+    font-size: 12px;
+    color: #ffffff;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+#workspaces button {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+    padding: 0 10px;
+    margin: 0 2px;
+}
+
+#workspaces button.focused {
+    background: #458588;
+    border-bottom: 2px solid #ffffff;
+}
+
+#workspaces button.urgent {
+    background-color: #cc241d;
+}
+
+#mode {
+    background: #458588;
+    border-bottom: 2px solid #ffffff;
+}
+
+#clock,
+#battery,
+#cpu,
+#temperature,
+#keyboard-state,
+#memory,
+#network,
+#pulseaudio,
+#tray,
+#mode,
+#idle_inhibitor,
+#language,
+#custompower {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+    padding: 0 10px;
+    margin: 0 5px;
+}
+
+#clock {
+    font-weight: bold;
+}
+
+#cpu {
+	font-family: "JetBrainsMono NF", "Roboto Mono";	
+}
+
+#battery.charging {
+    color: #b8bb26;
+}
+
+#battery.warning:not(.charging) {
+    color: #fabd2f;
+}
+
+#battery.critical:not(.charging) {
+    color: #cc241d;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes blink {
+    to {
+        background-color: #cc241d;
+        color: #000000;
+    }
+}

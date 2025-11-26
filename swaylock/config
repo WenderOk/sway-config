@@ -1,0 +1,8 @@
+ignore-empty-password
+clock
+timestr=%H.%M.%S
+datestr=%A, %m %Y
+inside-color=#00000000
+ring-color=#00000000
+indicator-thickness=1px
+line-uses-ring

@@ -1,2 +1,2 @@
-# sway-config
-My sway dotfiles for void linux.
+# Dotfiles for Void linux
+My  dotfiles for void linux.
